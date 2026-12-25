@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" role="img" aria-labelledby="title">
+<title id="title">Hangi yönler karışıyor?</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1000" height="528" rx="20" fill="#0c1623"/>
+<text x="36" y="46" font-size="27" fill="#f4f8fc" font-weight="700" text-anchor="start">Hangi yönler karışıyor?</text>
+<text x="36" y="78" font-size="18" fill="#b3c7da" font-weight="400" text-anchor="start">Satırlar gerçek görevi, sütunlar modelin tahminini gösterir. Her satırda 4.296 deneme var.</text>
+<text x="38" y="131" font-size="17" fill="#b3c7da" font-weight="700" text-anchor="start">Gerçek yön</text>
+<text x="294" y="131" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="middle">Sol</text>
+<text x="38" y="195" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">Sol</text>
+<rect x="203" y="147" width="182" height="80" rx="7" fill="#62ebc0"/>
+<text x="294" y="182" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%59,9</text>
+<text x="294" y="209" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">2.575</text>
+<rect x="393" y="147" width="182" height="80" rx="7" fill="#324e69"/>
+<text x="484" y="182" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%23,0</text>
+<text x="484" y="209" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">987</text>
+<rect x="583" y="147" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="674" y="182" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%11,9</text>
+<text x="674" y="209" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">512</text>
+<rect x="773" y="147" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="864" y="182" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%5,2</text>
+<text x="864" y="209" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">222</text>
+<text x="484" y="131" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="middle">Sağ</text>
+<text x="38" y="283" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">Sağ</text>
+<rect x="203" y="235" width="182" height="80" rx="7" fill="#324e69"/>
+<text x="294" y="270" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%19,8</text>
+<text x="294" y="297" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">851</text>
+<rect x="393" y="235" width="182" height="80" rx="7" fill="#62ebc0"/>
+<text x="484" y="270" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%61,3</text>
+<text x="484" y="297" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">2.632</text>
+<rect x="583" y="235" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="674" y="270" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%12,2</text>
+<text x="674" y="297" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">524</text>
+<rect x="773" y="235" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="864" y="270" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%6,7</text>
+<text x="864" y="297" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">289</text>
+<text x="674" y="131" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="middle">İleri</text>
+<text x="38" y="371" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">İleri</text>
+<rect x="203" y="323" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="294" y="358" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%14,4</text>
+<text x="294" y="385" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">618</text>
+<rect x="393" y="323" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="484" y="358" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%13,9</text>
+<text x="484" y="385" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">599</text>
+<rect x="583" y="323" width="182" height="80" rx="7" fill="#62ebc0"/>
+<text x="674" y="358" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%47,0</text>
+<text x="674" y="385" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">2.020</text>
+<rect x="773" y="323" width="182" height="80" rx="7" fill="#ffc47a"/>
+<text x="864" y="358" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%24,7</text>
+<text x="864" y="385" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">1.059</text>
+<text x="864" y="131" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="middle">Geri</text>
+<text x="38" y="459" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">Geri</text>
+<rect x="203" y="411" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="294" y="446" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%10,1</text>
+<text x="294" y="473" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">436</text>
+<rect x="393" y="411" width="182" height="80" rx="7" fill="#1c3045"/>
+<text x="484" y="446" font-size="24" fill="#f4f8fc" font-weight="700" text-anchor="middle">%9,0</text>
+<text x="484" y="473" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">388</text>
+<rect x="583" y="411" width="182" height="80" rx="7" fill="#ffc47a"/>
+<text x="674" y="446" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%26,0</text>
+<text x="674" y="473" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">1.119</text>
+<rect x="773" y="411" width="182" height="80" rx="7" fill="#62ebc0"/>
+<text x="864" y="446" font-size="24" fill="#0c1623" font-weight="700" text-anchor="middle">%54,8</text>
+<text x="864" y="473" font-size="17" fill="#0c1623" font-weight="400" text-anchor="middle">2.353</text>
+</svg>

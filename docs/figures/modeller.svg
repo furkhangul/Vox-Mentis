@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="367" viewBox="0 0 1000 367" role="img" aria-labelledby="title">
+<title id="title">Aynı test kayıtlarında üç model</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1000" height="367" rx="20" fill="#0c1623"/>
+<text x="36" y="46" font-size="27" fill="#f4f8fc" font-weight="700" text-anchor="start">Aynı test kayıtlarında üç model</text>
+<text x="36" y="78" font-size="18" fill="#b3c7da" font-weight="400" text-anchor="start">Graz A02–A09   /   İkinci gün   /   2.304 deneme   /   Kişisel kalibrasyon yok</text>
+<text x="36" y="137" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="start">Tek katılımcı</text>
+<rect x="233" y="117" width="595" height="25" rx="4" fill="#2b4055"/>
+<rect x="233" y="117" width="199.37" height="25" rx="4" fill="#b3c7da"/>
+<text x="963" y="138" font-size="24" fill="#b3c7da" font-weight="700" text-anchor="end">%33,51</text>
+<text x="36" y="204" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="start">Graz grubu</text>
+<rect x="233" y="184" width="595" height="25" rx="4" fill="#2b4055"/>
+<rect x="233" y="184" width="294.66" height="25" rx="4" fill="#81b9ff"/>
+<text x="963" y="205" font-size="24" fill="#81b9ff" font-weight="700" text-anchor="end">%49,52</text>
+<text x="36" y="271" font-size="20" fill="#f4f8fc" font-weight="700" text-anchor="start">Üç veri kaynağı</text>
+<rect x="233" y="251" width="595" height="25" rx="4" fill="#2b4055"/>
+<rect x="233" y="251" width="304.21" height="25" rx="4" fill="#62ebc0"/>
+<text x="963" y="272" font-size="24" fill="#62ebc0" font-weight="700" text-anchor="end">%51,13</text>
+<line x1="381.75" y1="100" x2="381.75" y2="292" stroke="#f4f8fc" stroke-width="2" stroke-dasharray="4 5"/>
+<text x="233" y="324" font-size="17" fill="#b3c7da" font-weight="400" text-anchor="middle">%0</text>
+<text x="381.75" y="324" font-size="17" fill="#f4f8fc" font-weight="400" text-anchor="middle">Şans düzeyi  %25</text>
+<text x="828" y="324" font-size="17" fill="#b3c7da" font-weight="400" text-anchor="middle">%100</text>
+</svg>

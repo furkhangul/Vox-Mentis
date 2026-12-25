@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title">
+<title id="title">Vox Mentis — 22 EEG kanalının şematik yerleşimi</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1000" height="280" rx="20" fill="#0c1623"/>
+<defs><radialGradient id="a"><stop stop-color="#144252"/>
+    <stop offset="1" stop-color="#0c1623"/></radialGradient></defs>
+    <ellipse cx="796" cy="140" rx="200" ry="137" fill="url(#a)"/>
+<text x="44" y="55" font-size="17" fill="#62ebc0" font-weight="700" text-anchor="start">EEG   /   MOTOR İMGELEME</text>
+<text x="40" y="132" font-size="74" fill="#f4f8fc" font-weight="700" text-anchor="start">Vox Mentis</text>
+<text x="44" y="177" font-size="23" fill="#b3c7da" font-weight="400" text-anchor="start">Beyin sinyallerinden dört yönün sınıflandırılması</text>
+<line x1="44" y1="207" x2="562" y2="207" stroke="#2b4055" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="245" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">22 kanal</text>
+<text x="211" y="245" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">3 saniye</text>
+<text x="375" y="245" font-size="21" fill="#f4f8fc" font-weight="700" text-anchor="start">4 hareket görevi</text>
+<circle cx="796" cy="140" r="112" fill="none" stroke="#648b9d" stroke-width="2.5"/>
+<path d="M782 29 L796 14 L810 29 M684 123 Q667 120 679 155 L685 158 M908 123 Q925 120 913 155 L907 158" fill="none" stroke="#648b9d" stroke-width="2"/>
+<line x1="796" y1="30" x2="796" y2="250" stroke="#436675" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="685" y1="140" x2="907" y2="140" stroke="#436675" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="796" cy="67" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="734" cy="103" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="765" cy="103" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="796" cy="103" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="827" cy="103" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="858" cy="103" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="703" cy="140" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="734" cy="140" r="15" fill="#143c40" stroke="#62ebc0" stroke-width="2.5"/>
+<text x="734" y="145" font-size="15" fill="#62ebc0" font-weight="700" text-anchor="middle">C3</text>
+<circle cx="765" cy="140" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="796" cy="140" r="15" fill="#143c40" stroke="#62ebc0" stroke-width="2.5"/>
+<text x="796" y="145" font-size="15" fill="#62ebc0" font-weight="700" text-anchor="middle">Cz</text>
+<circle cx="827" cy="140" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="858" cy="140" r="15" fill="#143c40" stroke="#62ebc0" stroke-width="2.5"/>
+<text x="858" y="145" font-size="15" fill="#62ebc0" font-weight="700" text-anchor="middle">C4</text>
+<circle cx="889" cy="140" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="734" cy="177" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="765" cy="177" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="796" cy="177" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="827" cy="177" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="858" cy="177" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="765" cy="207" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="796" cy="207" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="827" cy="207" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+<circle cx="796" cy="233" r="5" fill="#0c1623" stroke="#81b9ff" stroke-width="2.5"/>
+</svg>

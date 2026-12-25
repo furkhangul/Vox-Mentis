@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title">
+<title id="title">Aynı görev tekrarlandığında tahmin nasıl değişiyor?</title>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1000" height="430" rx="20" fill="#0c1623"/>
+<text x="36" y="46" font-size="27" fill="#f4f8fc" font-weight="700" text-anchor="start">Aynı görev tekrarlandığında tahmin nasıl değişiyor?</text>
+<text x="36" y="78" font-size="18" fill="#b3c7da" font-weight="400" text-anchor="start">İkinci gün   /   Tek pencere ölçümü ve aynı etiketli kayıtlarla çevrimdışı simülasyon</text>
+<rect x="246" y="135" width="711" height="223" rx="6" fill="#14283b"/>
+<text x="140" y="118" font-size="17" fill="#b3c7da" font-weight="700" text-anchor="middle">Tek deneme</text>
+<text x="598" y="118" font-size="17" fill="#b3c7da" font-weight="700" text-anchor="middle">Tekrar simülasyonu</text>
+<rect x="80" y="230.04608938547486" width="48" height="116.95391061452514" rx="3" fill="#81b9ff"/>
+<text x="104" y="218.04608938547486" font-size="16" fill="#81b9ff" font-weight="700" text-anchor="middle">%56,8</text>
+<text x="137" y="382" font-size="17" fill="#f4f8fc" font-weight="700" text-anchor="middle">1 pencere</text>
+<rect x="261" y="214.89338919925513" width="48" height="132.10661080074487" rx="3" fill="#81b9ff"/>
+<text x="285" y="202.89338919925513" font-size="16" fill="#81b9ff" font-weight="700" text-anchor="middle">%64,1</text>
+<text x="318" y="382" font-size="17" fill="#f4f8fc" font-weight="700" text-anchor="middle">2 pencere</text>
+<rect x="442" y="208.65260196905766" width="48" height="138.34739803094234" rx="3" fill="#81b9ff"/>
+<text x="466" y="196.65260196905766" font-size="16" fill="#81b9ff" font-weight="700" text-anchor="middle">%67,2</text>
+<text x="499" y="382" font-size="17" fill="#f4f8fc" font-weight="700" text-anchor="middle">3 pencere</text>
+<rect x="623" y="206.31005586592178" width="48" height="140.68994413407822" rx="3" fill="#81b9ff"/>
+<text x="647" y="194.31005586592178" font-size="16" fill="#81b9ff" font-weight="700" text-anchor="middle">%68,3</text>
+<text x="680" y="382" font-size="17" fill="#f4f8fc" font-weight="700" text-anchor="middle">4 pencere</text>
+<rect x="804" y="199.0281690140845" width="48" height="147.9718309859155" rx="3" fill="#81b9ff"/>
+<text x="828" y="187.0281690140845" font-size="16" fill="#81b9ff" font-weight="700" text-anchor="middle">%71,8</text>
+<text x="861" y="382" font-size="17" fill="#f4f8fc" font-weight="700" text-anchor="middle">5 pencere</text>
+<rect x="146" y="211.27304469273744" width="48" height="135.72695530726256" rx="3" fill="#62ebc0"/>
+<text x="170" y="199.27304469273744" font-size="16" fill="#62ebc0" font-weight="700" text-anchor="middle">%65,9</text>
+<rect x="327" y="194.13035381750467" width="48" height="152.86964618249533" rx="3" fill="#62ebc0"/>
+<text x="351" y="182.13035381750467" font-size="16" fill="#62ebc0" font-weight="700" text-anchor="middle">%74,2</text>
+<rect x="508" y="184.74964838255977" width="48" height="162.25035161744023" rx="3" fill="#62ebc0"/>
+<text x="532" y="172.74964838255977" font-size="16" fill="#62ebc0" font-weight="700" text-anchor="middle">%78,8</text>
+<rect x="689" y="177.5391061452514" width="48" height="169.4608938547486" rx="3" fill="#62ebc0"/>
+<text x="713" y="165.5391061452514" font-size="16" fill="#62ebc0" font-weight="700" text-anchor="middle">%82,3</text>
+<rect x="870" y="174.48708920187792" width="48" height="172.51291079812208" rx="3" fill="#62ebc0"/>
+<text x="894" y="162.48708920187792" font-size="16" fill="#62ebc0" font-weight="700" text-anchor="middle">%83,7</text>
+<line x1="44" y1="347" x2="957" y2="347" stroke="#b3c7da" stroke-width="1" stroke-dasharray="none"/>
+<rect x="240" y="400" width="14" height="14" rx="4" fill="#81b9ff"/>
+<text x="264" y="413" font-size="17" fill="#81b9ff" font-weight="700" text-anchor="start">Kalibrasyonsuz</text>
+<rect x="548" y="400" width="14" height="14" rx="4" fill="#62ebc0"/>
+<text x="572" y="413" font-size="17" fill="#62ebc0" font-weight="700" text-anchor="start">İlk günle kalibre edilmiş</text>
+</svg>
