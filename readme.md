@@ -4,7 +4,7 @@
 
 **Bir kişi hareket etmeden sol elini, sağ elini, iki ayağını veya dilini hareket ettirdiğini hayal ettiğinde, üç saniyelik EEG kaydından hangi görevi yaptığını tahmin edebilir miyiz?** Vox Mentis bu soruyu iki araştırma merkezinin açık kayıtlarında inceliyor. HandPilot Car önizlemesi, modelin seçtiği görevi bir yön komutuna çeviriyor.
 
-[Sonuçlar](#sonuclar) · [Veri ve yöntem](#yontem) · [Paneller](#paneller) · [Kurulum](#kurulum) · [Laboratuvar](#laboratuvar) · [EVET/HAYIR el kitabı](#el-kitabi) · [Dosyalar](#dosyalar)
+[Sunum ve konuşmacı rehberi](sunum/) · [Sonuçlar](#sonuclar) · [Veri ve yöntem](#yontem) · [Paneller](#paneller) · [Kurulum](#kurulum) · [Laboratuvar](#laboratuvar) · [EVET/HAYIR el kitabı](#el-kitabi) · [Dosyalar](#dosyalar)
 
 > [!IMPORTANT]
 > **Yeni katılımcılarda tek deneme doğruluğu %55,75.** İlk gün verisiyle kişiselleştirme, aynı ikinci gün kayıtlarında doğruluğu %56,77’den %65,89’a çıkardı. %70–80 hedefi, kalibrasyonsuz tek denemede karşılanmadı. Tekrar simülasyonunda elde edilen daha yüksek oranlar canlı sürüşte doğrulanmadı.
