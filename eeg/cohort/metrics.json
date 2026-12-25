@@ -1,0 +1,2973 @@
+{
+  "labels": [
+    "SOL",
+    "SAĞ",
+    "İLERİ",
+    "GERİ"
+  ],
+  "threshold": 0.75,
+  "final_sessions": [
+    "A01E",
+    "A01T",
+    "A02E",
+    "A02T",
+    "A03E",
+    "A03T",
+    "A04E",
+    "A04T",
+    "A05E",
+    "A05T",
+    "A06E",
+    "A06T",
+    "A07E",
+    "A07T",
+    "A08E",
+    "A08T",
+    "A09E",
+    "A09T"
+  ],
+  "final_trials": 4696,
+  "total_trials": 5184,
+  "paired_sessions": [
+    "A02E",
+    "A03E",
+    "A04E",
+    "A05E",
+    "A06E",
+    "A07E",
+    "A08E",
+    "A09E"
+  ],
+  "paired": {
+    "old": {
+      "trials": 2304,
+      "correct": 772,
+      "accuracy": 0.3350694444444444,
+      "accepted_correct": 522,
+      "wrong_moves": 964,
+      "stopped": 818,
+      "confusion": [
+        [
+          328,
+          136,
+          104,
+          8
+        ],
+        [
+          249,
+          153,
+          163,
+          11
+        ],
+        [
+          261,
+          68,
+          234,
+          13
+        ],
+        [
+          249,
+          76,
+          194,
+          57
+        ]
+      ]
+    },
+    "aligned_single": {
+      "trials": 2304,
+      "correct": 1041,
+      "accuracy": 0.4518229166666667,
+      "accepted_correct": 12,
+      "wrong_moves": 6,
+      "stopped": 2286,
+      "confusion": [
+        [
+          223,
+          105,
+          145,
+          103
+        ],
+        [
+          70,
+          208,
+          193,
+          105
+        ],
+        [
+          46,
+          53,
+          324,
+          153
+        ],
+        [
+          54,
+          34,
+          202,
+          286
+        ]
+      ]
+    },
+    "fixed": {
+      "trials": 2304,
+      "correct": 924,
+      "accuracy": 0.4010416666666667,
+      "accepted_correct": 375,
+      "wrong_moves": 333,
+      "stopped": 1596,
+      "confusion": [
+        [
+          291,
+          175,
+          34,
+          76
+        ],
+        [
+          113,
+          300,
+          36,
+          127
+        ],
+        [
+          178,
+          157,
+          95,
+          146
+        ],
+        [
+          158,
+          129,
+          51,
+          238
+        ]
+      ]
+    },
+    "group": {
+      "trials": 2304,
+      "correct": 1141,
+      "accuracy": 0.4952256944444444,
+      "accepted_correct": 251,
+      "wrong_moves": 93,
+      "stopped": 1960,
+      "confusion": [
+        [
+          271,
+          138,
+          88,
+          79
+        ],
+        [
+          84,
+          291,
+          105,
+          96
+        ],
+        [
+          82,
+          79,
+          250,
+          165
+        ],
+        [
+          83,
+          61,
+          103,
+          329
+        ]
+      ]
+    }
+  },
+  "loso": {
+    "trials": 5184,
+    "correct": 2722,
+    "accuracy": 0.5250771604938271,
+    "accepted_correct": 610,
+    "wrong_moves": 186,
+    "stopped": 4388,
+    "confusion": [
+      [
+        667,
+        311,
+        187,
+        131
+      ],
+      [
+        183,
+        707,
+        224,
+        182
+      ],
+      [
+        198,
+        187,
+        591,
+        320
+      ],
+      [
+        149,
+        145,
+        245,
+        757
+      ]
+    ]
+  },
+  "sessions": {
+    "A01T": {
+      "sessions": [
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4142,
+      "group": {
+        "trials": 288,
+        "correct": 208,
+        "accuracy": 0.7222222222222222,
+        "accepted_correct": 59,
+        "wrong_moves": 8,
+        "stopped": 221,
+        "confusion": [
+          [
+            50,
+            21,
+            0,
+            1
+          ],
+          [
+            3,
+            69,
+            0,
+            0
+          ],
+          [
+            6,
+            10,
+            36,
+            20
+          ],
+          [
+            2,
+            3,
+            14,
+            53
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 126,
+        "accuracy": 0.4375,
+        "accepted_correct": 70,
+        "wrong_moves": 32,
+        "stopped": 186,
+        "confusion": [
+          [
+            55,
+            17,
+            0,
+            0
+          ],
+          [
+            6,
+            66,
+            0,
+            0
+          ],
+          [
+            32,
+            39,
+            0,
+            1
+          ],
+          [
+            37,
+            30,
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    "A01E": {
+      "sessions": [
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4142,
+      "group": {
+        "trials": 288,
+        "correct": 211,
+        "accuracy": 0.7326388888888888,
+        "accepted_correct": 79,
+        "wrong_moves": 0,
+        "stopped": 209,
+        "confusion": [
+          [
+            57,
+            14,
+            1,
+            0
+          ],
+          [
+            4,
+            67,
+            1,
+            0
+          ],
+          [
+            7,
+            2,
+            36,
+            27
+          ],
+          [
+            3,
+            5,
+            13,
+            51
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 132,
+        "accuracy": 0.4583333333333333,
+        "accepted_correct": 80,
+        "wrong_moves": 27,
+        "stopped": 181,
+        "confusion": [
+          [
+            66,
+            6,
+            0,
+            0
+          ],
+          [
+            11,
+            61,
+            0,
+            0
+          ],
+          [
+            50,
+            20,
+            2,
+            0
+          ],
+          [
+            49,
+            20,
+            0,
+            3
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 246,
+        "accuracy": 0.8541666666666666,
+        "accepted_correct": 183,
+        "wrong_moves": 10,
+        "stopped": 95,
+        "confusion": [
+          [
+            67,
+            1,
+            2,
+            2
+          ],
+          [
+            10,
+            60,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            62,
+            8
+          ],
+          [
+            2,
+            0,
+            13,
+            57
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 255,
+        "accuracy": 0.8854166666666666,
+        "accepted_correct": 28,
+        "wrong_moves": 0,
+        "stopped": 260,
+        "confusion": [
+          [
+            68,
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            68,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            57,
+            13
+          ],
+          [
+            0,
+            0,
+            10,
+            62
+          ]
+        ]
+      }
+    },
+    "A02T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4143,
+      "group": {
+        "trials": 288,
+        "correct": 99,
+        "accuracy": 0.34375,
+        "accepted_correct": 7,
+        "wrong_moves": 6,
+        "stopped": 275,
+        "confusion": [
+          [
+            29,
+            17,
+            17,
+            9
+          ],
+          [
+            18,
+            17,
+            24,
+            13
+          ],
+          [
+            16,
+            6,
+            21,
+            29
+          ],
+          [
+            21,
+            13,
+            6,
+            32
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 89,
+        "accuracy": 0.3090277777777778,
+        "accepted_correct": 10,
+        "wrong_moves": 25,
+        "stopped": 253,
+        "confusion": [
+          [
+            37,
+            27,
+            8,
+            0
+          ],
+          [
+            24,
+            41,
+            7,
+            0
+          ],
+          [
+            37,
+            24,
+            11,
+            0
+          ],
+          [
+            40,
+            28,
+            4,
+            0
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 75,
+        "accuracy": 0.2604166666666667,
+        "accepted_correct": 34,
+        "wrong_moves": 97,
+        "stopped": 157,
+        "confusion": [
+          [
+            43,
+            26,
+            3,
+            0
+          ],
+          [
+            36,
+            29,
+            7,
+            0
+          ],
+          [
+            37,
+            32,
+            3,
+            0
+          ],
+          [
+            41,
+            30,
+            1,
+            0
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 99,
+        "accuracy": 0.34375,
+        "accepted_correct": 0,
+        "wrong_moves": 0,
+        "stopped": 288,
+        "confusion": [
+          [
+            18,
+            3,
+            36,
+            15
+          ],
+          [
+            6,
+            8,
+            45,
+            13
+          ],
+          [
+            3,
+            0,
+            33,
+            36
+          ],
+          [
+            16,
+            5,
+            11,
+            40
+          ]
+        ]
+      }
+    },
+    "A02E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4143,
+      "group": {
+        "trials": 288,
+        "correct": 86,
+        "accuracy": 0.2986111111111111,
+        "accepted_correct": 5,
+        "wrong_moves": 13,
+        "stopped": 270,
+        "confusion": [
+          [
+            21,
+            15,
+            14,
+            22
+          ],
+          [
+            18,
+            29,
+            15,
+            10
+          ],
+          [
+            19,
+            7,
+            13,
+            33
+          ],
+          [
+            37,
+            10,
+            2,
+            23
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 81,
+        "accuracy": 0.28125,
+        "accepted_correct": 8,
+        "wrong_moves": 10,
+        "stopped": 270,
+        "confusion": [
+          [
+            24,
+            38,
+            10,
+            0
+          ],
+          [
+            18,
+            41,
+            13,
+            0
+          ],
+          [
+            37,
+            19,
+            16,
+            0
+          ],
+          [
+            43,
+            24,
+            5,
+            0
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 75,
+        "accuracy": 0.2604166666666667,
+        "accepted_correct": 56,
+        "wrong_moves": 160,
+        "stopped": 72,
+        "confusion": [
+          [
+            61,
+            8,
+            3,
+            0
+          ],
+          [
+            56,
+            11,
+            5,
+            0
+          ],
+          [
+            66,
+            3,
+            3,
+            0
+          ],
+          [
+            63,
+            7,
+            2,
+            0
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 97,
+        "accuracy": 0.3368055555555556,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            25,
+            8,
+            29,
+            10
+          ],
+          [
+            15,
+            15,
+            29,
+            13
+          ],
+          [
+            15,
+            3,
+            21,
+            33
+          ],
+          [
+            20,
+            4,
+            12,
+            36
+          ]
+        ]
+      }
+    },
+    "A03T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4153,
+      "group": {
+        "trials": 288,
+        "correct": 215,
+        "accuracy": 0.7465277777777778,
+        "accepted_correct": 38,
+        "wrong_moves": 1,
+        "stopped": 249,
+        "confusion": [
+          [
+            50,
+            7,
+            7,
+            8
+          ],
+          [
+            4,
+            52,
+            2,
+            14
+          ],
+          [
+            3,
+            8,
+            61,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            52
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 197,
+        "accuracy": 0.6840277777777778,
+        "accepted_correct": 54,
+        "wrong_moves": 4,
+        "stopped": 230,
+        "confusion": [
+          [
+            63,
+            3,
+            0,
+            6
+          ],
+          [
+            13,
+            44,
+            0,
+            15
+          ],
+          [
+            31,
+            5,
+            28,
+            8
+          ],
+          [
+            5,
+            0,
+            5,
+            62
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 94,
+        "accuracy": 0.3263888888888889,
+        "accepted_correct": 82,
+        "wrong_moves": 159,
+        "stopped": 47,
+        "confusion": [
+          [
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            63,
+            8,
+            1,
+            0
+          ],
+          [
+            69,
+            0,
+            3,
+            0
+          ],
+          [
+            61,
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 192,
+        "accuracy": 0.6666666666666666,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            54,
+            5,
+            8,
+            5
+          ],
+          [
+            3,
+            50,
+            14,
+            5
+          ],
+          [
+            8,
+            7,
+            56,
+            1
+          ],
+          [
+            3,
+            0,
+            37,
+            32
+          ]
+        ]
+      }
+    },
+    "A03E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4153,
+      "group": {
+        "trials": 288,
+        "correct": 208,
+        "accuracy": 0.7222222222222222,
+        "accepted_correct": 60,
+        "wrong_moves": 3,
+        "stopped": 225,
+        "confusion": [
+          [
+            47,
+            7,
+            7,
+            11
+          ],
+          [
+            2,
+            60,
+            5,
+            5
+          ],
+          [
+            1,
+            6,
+            51,
+            14
+          ],
+          [
+            2,
+            2,
+            18,
+            50
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 191,
+        "accuracy": 0.6631944444444444,
+        "accepted_correct": 61,
+        "wrong_moves": 7,
+        "stopped": 220,
+        "confusion": [
+          [
+            54,
+            1,
+            0,
+            17
+          ],
+          [
+            8,
+            50,
+            0,
+            14
+          ],
+          [
+            10,
+            7,
+            24,
+            31
+          ],
+          [
+            3,
+            2,
+            4,
+            63
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 124,
+        "accuracy": 0.4305555555555556,
+        "accepted_correct": 83,
+        "wrong_moves": 104,
+        "stopped": 101,
+        "confusion": [
+          [
+            71,
+            0,
+            0,
+            1
+          ],
+          [
+            51,
+            20,
+            1,
+            0
+          ],
+          [
+            55,
+            0,
+            17,
+            0
+          ],
+          [
+            50,
+            1,
+            5,
+            16
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 202,
+        "accuracy": 0.7013888888888888,
+        "accepted_correct": 3,
+        "wrong_moves": 0,
+        "stopped": 285,
+        "confusion": [
+          [
+            41,
+            4,
+            12,
+            15
+          ],
+          [
+            3,
+            56,
+            7,
+            6
+          ],
+          [
+            2,
+            2,
+            65,
+            3
+          ],
+          [
+            1,
+            2,
+            29,
+            40
+          ]
+        ]
+      }
+    },
+    "A04T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4206,
+      "group": {
+        "trials": 288,
+        "correct": 138,
+        "accuracy": 0.4791666666666667,
+        "accepted_correct": 7,
+        "wrong_moves": 4,
+        "stopped": 277,
+        "confusion": [
+          [
+            26,
+            11,
+            25,
+            10
+          ],
+          [
+            10,
+            37,
+            17,
+            8
+          ],
+          [
+            14,
+            7,
+            36,
+            15
+          ],
+          [
+            3,
+            17,
+            13,
+            39
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 104,
+        "accuracy": 0.3611111111111111,
+        "accepted_correct": 42,
+        "wrong_moves": 23,
+        "stopped": 223,
+        "confusion": [
+          [
+            25,
+            42,
+            2,
+            3
+          ],
+          [
+            4,
+            65,
+            1,
+            2
+          ],
+          [
+            10,
+            52,
+            6,
+            4
+          ],
+          [
+            4,
+            59,
+            1,
+            8
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 93,
+        "accuracy": 0.3229166666666667,
+        "accepted_correct": 46,
+        "wrong_moves": 68,
+        "stopped": 174,
+        "confusion": [
+          [
+            25,
+            37,
+            9,
+            1
+          ],
+          [
+            8,
+            56,
+            8,
+            0
+          ],
+          [
+            19,
+            42,
+            11,
+            0
+          ],
+          [
+            10,
+            56,
+            5,
+            1
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 106,
+        "accuracy": 0.3680555555555556,
+        "accepted_correct": 0,
+        "wrong_moves": 1,
+        "stopped": 287,
+        "confusion": [
+          [
+            16,
+            5,
+            38,
+            13
+          ],
+          [
+            4,
+            11,
+            41,
+            16
+          ],
+          [
+            8,
+            3,
+            50,
+            11
+          ],
+          [
+            6,
+            7,
+            30,
+            29
+          ]
+        ]
+      }
+    },
+    "A04E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4206,
+      "group": {
+        "trials": 288,
+        "correct": 124,
+        "accuracy": 0.4305555555555556,
+        "accepted_correct": 18,
+        "wrong_moves": 12,
+        "stopped": 258,
+        "confusion": [
+          [
+            30,
+            15,
+            22,
+            5
+          ],
+          [
+            9,
+            31,
+            22,
+            10
+          ],
+          [
+            11,
+            3,
+            14,
+            44
+          ],
+          [
+            6,
+            6,
+            11,
+            49
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 88,
+        "accuracy": 0.3055555555555556,
+        "accepted_correct": 49,
+        "wrong_moves": 40,
+        "stopped": 199,
+        "confusion": [
+          [
+            3,
+            69,
+            0,
+            0
+          ],
+          [
+            2,
+            68,
+            2,
+            0
+          ],
+          [
+            4,
+            47,
+            3,
+            18
+          ],
+          [
+            3,
+            53,
+            2,
+            14
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 86,
+        "accuracy": 0.2986111111111111,
+        "accepted_correct": 43,
+        "wrong_moves": 96,
+        "stopped": 149,
+        "confusion": [
+          [
+            14,
+            49,
+            9,
+            0
+          ],
+          [
+            4,
+            58,
+            10,
+            0
+          ],
+          [
+            8,
+            50,
+            14,
+            0
+          ],
+          [
+            7,
+            59,
+            6,
+            0
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 89,
+        "accuracy": 0.3090277777777778,
+        "accepted_correct": 0,
+        "wrong_moves": 1,
+        "stopped": 287,
+        "confusion": [
+          [
+            14,
+            6,
+            40,
+            12
+          ],
+          [
+            8,
+            7,
+            44,
+            13
+          ],
+          [
+            5,
+            3,
+            25,
+            39
+          ],
+          [
+            5,
+            3,
+            21,
+            43
+          ]
+        ]
+      }
+    },
+    "A05T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4158,
+      "group": {
+        "trials": 288,
+        "correct": 96,
+        "accuracy": 0.3333333333333333,
+        "accepted_correct": 7,
+        "wrong_moves": 9,
+        "stopped": 272,
+        "confusion": [
+          [
+            20,
+            30,
+            12,
+            10
+          ],
+          [
+            14,
+            27,
+            17,
+            14
+          ],
+          [
+            9,
+            27,
+            27,
+            9
+          ],
+          [
+            9,
+            19,
+            22,
+            22
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 77,
+        "accuracy": 0.2673611111111111,
+        "accepted_correct": 44,
+        "wrong_moves": 135,
+        "stopped": 109,
+        "confusion": [
+          [
+            69,
+            3,
+            0,
+            0
+          ],
+          [
+            64,
+            8,
+            0,
+            0
+          ],
+          [
+            70,
+            2,
+            0,
+            0
+          ],
+          [
+            70,
+            2,
+            0,
+            0
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 73,
+        "accuracy": 0.2534722222222222,
+        "accepted_correct": 62,
+        "wrong_moves": 176,
+        "stopped": 50,
+        "confusion": [
+          [
+            67,
+            5,
+            0,
+            0
+          ],
+          [
+            66,
+            6,
+            0,
+            0
+          ],
+          [
+            68,
+            4,
+            0,
+            0
+          ],
+          [
+            68,
+            4,
+            0,
+            0
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 91,
+        "accuracy": 0.3159722222222222,
+        "accepted_correct": 0,
+        "wrong_moves": 0,
+        "stopped": 288,
+        "confusion": [
+          [
+            10,
+            27,
+            26,
+            9
+          ],
+          [
+            10,
+            21,
+            20,
+            21
+          ],
+          [
+            3,
+            23,
+            31,
+            15
+          ],
+          [
+            4,
+            12,
+            27,
+            29
+          ]
+        ]
+      }
+    },
+    "A05E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4158,
+      "group": {
+        "trials": 288,
+        "correct": 114,
+        "accuracy": 0.3958333333333333,
+        "accepted_correct": 2,
+        "wrong_moves": 2,
+        "stopped": 284,
+        "confusion": [
+          [
+            25,
+            23,
+            13,
+            11
+          ],
+          [
+            15,
+            32,
+            13,
+            12
+          ],
+          [
+            10,
+            14,
+            36,
+            12
+          ],
+          [
+            8,
+            23,
+            20,
+            21
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 82,
+        "accuracy": 0.2847222222222222,
+        "accepted_correct": 47,
+        "wrong_moves": 101,
+        "stopped": 140,
+        "confusion": [
+          [
+            69,
+            3,
+            0,
+            0
+          ],
+          [
+            59,
+            13,
+            0,
+            0
+          ],
+          [
+            68,
+            4,
+            0,
+            0
+          ],
+          [
+            62,
+            10,
+            0,
+            0
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 72,
+        "accuracy": 0.25,
+        "accepted_correct": 71,
+        "wrong_moves": 211,
+        "stopped": 6,
+        "confusion": [
+          [
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            72,
+            0,
+            0,
+            0
+          ],
+          [
+            72,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 98,
+        "accuracy": 0.3402777777777778,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            15,
+            20,
+            27,
+            10
+          ],
+          [
+            11,
+            22,
+            24,
+            15
+          ],
+          [
+            3,
+            10,
+            41,
+            18
+          ],
+          [
+            8,
+            12,
+            32,
+            20
+          ]
+        ]
+      }
+    },
+    "A06T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4262,
+      "group": {
+        "trials": 288,
+        "correct": 143,
+        "accuracy": 0.4965277777777778,
+        "accepted_correct": 36,
+        "wrong_moves": 24,
+        "stopped": 228,
+        "confusion": [
+          [
+            37,
+            23,
+            7,
+            5
+          ],
+          [
+            11,
+            47,
+            5,
+            9
+          ],
+          [
+            9,
+            16,
+            31,
+            16
+          ],
+          [
+            12,
+            19,
+            13,
+            28
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 85,
+        "accuracy": 0.2951388888888889,
+        "accepted_correct": 49,
+        "wrong_moves": 76,
+        "stopped": 163,
+        "confusion": [
+          [
+            1,
+            5,
+            25,
+            41
+          ],
+          [
+            1,
+            1,
+            18,
+            52
+          ],
+          [
+            1,
+            1,
+            30,
+            40
+          ],
+          [
+            0,
+            4,
+            15,
+            53
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 76,
+        "accuracy": 0.2638888888888889,
+        "accepted_correct": 62,
+        "wrong_moves": 182,
+        "stopped": 44,
+        "confusion": [
+          [
+            6,
+            3,
+            63,
+            0
+          ],
+          [
+            2,
+            2,
+            68,
+            0
+          ],
+          [
+            3,
+            4,
+            65,
+            0
+          ],
+          [
+            3,
+            3,
+            63,
+            3
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 115,
+        "accuracy": 0.3993055555555556,
+        "accepted_correct": 1,
+        "wrong_moves": 2,
+        "stopped": 285,
+        "confusion": [
+          [
+            30,
+            14,
+            13,
+            15
+          ],
+          [
+            17,
+            27,
+            16,
+            12
+          ],
+          [
+            7,
+            15,
+            35,
+            15
+          ],
+          [
+            17,
+            12,
+            20,
+            23
+          ]
+        ]
+      }
+    },
+    "A06E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4262,
+      "group": {
+        "trials": 288,
+        "correct": 127,
+        "accuracy": 0.4409722222222222,
+        "accepted_correct": 29,
+        "wrong_moves": 19,
+        "stopped": 240,
+        "confusion": [
+          [
+            33,
+            17,
+            7,
+            15
+          ],
+          [
+            11,
+            38,
+            7,
+            16
+          ],
+          [
+            8,
+            12,
+            27,
+            25
+          ],
+          [
+            11,
+            15,
+            17,
+            29
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 81,
+        "accuracy": 0.28125,
+        "accepted_correct": 40,
+        "wrong_moves": 85,
+        "stopped": 163,
+        "confusion": [
+          [
+            1,
+            8,
+            13,
+            50
+          ],
+          [
+            1,
+            10,
+            8,
+            53
+          ],
+          [
+            0,
+            3,
+            17,
+            52
+          ],
+          [
+            0,
+            5,
+            14,
+            53
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 78,
+        "accuracy": 0.2708333333333333,
+        "accepted_correct": 64,
+        "wrong_moves": 146,
+        "stopped": 78,
+        "confusion": [
+          [
+            4,
+            2,
+            64,
+            2
+          ],
+          [
+            3,
+            3,
+            64,
+            2
+          ],
+          [
+            1,
+            3,
+            67,
+            1
+          ],
+          [
+            3,
+            2,
+            63,
+            4
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 110,
+        "accuracy": 0.3819444444444444,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            20,
+            9,
+            14,
+            29
+          ],
+          [
+            12,
+            24,
+            15,
+            21
+          ],
+          [
+            7,
+            13,
+            32,
+            20
+          ],
+          [
+            12,
+            11,
+            15,
+            34
+          ]
+        ]
+      }
+    },
+    "A07T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4148,
+      "group": {
+        "trials": 288,
+        "correct": 105,
+        "accuracy": 0.3645833333333333,
+        "accepted_correct": 8,
+        "wrong_moves": 9,
+        "stopped": 271,
+        "confusion": [
+          [
+            30,
+            14,
+            21,
+            7
+          ],
+          [
+            13,
+            14,
+            29,
+            16
+          ],
+          [
+            11,
+            15,
+            22,
+            24
+          ],
+          [
+            6,
+            2,
+            25,
+            39
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 86,
+        "accuracy": 0.2986111111111111,
+        "accepted_correct": 15,
+        "wrong_moves": 25,
+        "stopped": 248,
+        "confusion": [
+          [
+            52,
+            19,
+            1,
+            0
+          ],
+          [
+            38,
+            29,
+            5,
+            0
+          ],
+          [
+            41,
+            27,
+            3,
+            1
+          ],
+          [
+            46,
+            14,
+            10,
+            2
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 128,
+        "accuracy": 0.4444444444444444,
+        "accepted_correct": 56,
+        "wrong_moves": 41,
+        "stopped": 191,
+        "confusion": [
+          [
+            33,
+            39,
+            0,
+            0
+          ],
+          [
+            21,
+            44,
+            7,
+            0
+          ],
+          [
+            10,
+            12,
+            50,
+            0
+          ],
+          [
+            8,
+            7,
+            56,
+            1
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 145,
+        "accuracy": 0.5034722222222222,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            26,
+            30,
+            7,
+            9
+          ],
+          [
+            14,
+            29,
+            18,
+            11
+          ],
+          [
+            0,
+            1,
+            61,
+            10
+          ],
+          [
+            1,
+            0,
+            42,
+            29
+          ]
+        ]
+      }
+    },
+    "A07E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A08E",
+        "A08T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4148,
+      "group": {
+        "trials": 288,
+        "correct": 111,
+        "accuracy": 0.3854166666666667,
+        "accepted_correct": 18,
+        "wrong_moves": 11,
+        "stopped": 259,
+        "confusion": [
+          [
+            29,
+            14,
+            15,
+            14
+          ],
+          [
+            10,
+            23,
+            20,
+            19
+          ],
+          [
+            12,
+            20,
+            15,
+            25
+          ],
+          [
+            8,
+            0,
+            20,
+            44
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 97,
+        "accuracy": 0.3368055555555556,
+        "accepted_correct": 12,
+        "wrong_moves": 10,
+        "stopped": 266,
+        "confusion": [
+          [
+            44,
+            22,
+            6,
+            0
+          ],
+          [
+            20,
+            43,
+            8,
+            1
+          ],
+          [
+            32,
+            34,
+            6,
+            0
+          ],
+          [
+            34,
+            10,
+            24,
+            4
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 128,
+        "accuracy": 0.4444444444444444,
+        "accepted_correct": 68,
+        "wrong_moves": 67,
+        "stopped": 153,
+        "confusion": [
+          [
+            22,
+            41,
+            9,
+            0
+          ],
+          [
+            10,
+            46,
+            16,
+            0
+          ],
+          [
+            3,
+            11,
+            58,
+            0
+          ],
+          [
+            3,
+            6,
+            61,
+            2
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 140,
+        "accuracy": 0.4861111111111111,
+        "accepted_correct": 2,
+        "wrong_moves": 0,
+        "stopped": 286,
+        "confusion": [
+          [
+            26,
+            19,
+            11,
+            16
+          ],
+          [
+            13,
+            29,
+            15,
+            15
+          ],
+          [
+            3,
+            4,
+            53,
+            12
+          ],
+          [
+            0,
+            0,
+            40,
+            32
+          ]
+        ]
+      }
+    },
+    "A08T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4161,
+      "group": {
+        "trials": 288,
+        "correct": 203,
+        "accuracy": 0.7048611111111112,
+        "accepted_correct": 55,
+        "wrong_moves": 2,
+        "stopped": 231,
+        "confusion": [
+          [
+            61,
+            3,
+            7,
+            1
+          ],
+          [
+            5,
+            50,
+            14,
+            3
+          ],
+          [
+            23,
+            11,
+            35,
+            3
+          ],
+          [
+            5,
+            2,
+            8,
+            57
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 140,
+        "accuracy": 0.4861111111111111,
+        "accepted_correct": 58,
+        "wrong_moves": 8,
+        "stopped": 222,
+        "confusion": [
+          [
+            51,
+            20,
+            1,
+            0
+          ],
+          [
+            4,
+            68,
+            0,
+            0
+          ],
+          [
+            18,
+            51,
+            3,
+            0
+          ],
+          [
+            5,
+            48,
+            1,
+            18
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 137,
+        "accuracy": 0.4756944444444444,
+        "accepted_correct": 74,
+        "wrong_moves": 47,
+        "stopped": 167,
+        "confusion": [
+          [
+            70,
+            0,
+            2,
+            0
+          ],
+          [
+            31,
+            16,
+            19,
+            6
+          ],
+          [
+            44,
+            0,
+            27,
+            1
+          ],
+          [
+            30,
+            0,
+            18,
+            24
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 166,
+        "accuracy": 0.5763888888888888,
+        "accepted_correct": 1,
+        "wrong_moves": 0,
+        "stopped": 287,
+        "confusion": [
+          [
+            50,
+            1,
+            15,
+            6
+          ],
+          [
+            2,
+            36,
+            28,
+            6
+          ],
+          [
+            16,
+            5,
+            40,
+            11
+          ],
+          [
+            5,
+            5,
+            22,
+            40
+          ]
+        ]
+      }
+    },
+    "A08E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A09E",
+        "A09T"
+      ],
+      "train_trials": 4161,
+      "group": {
+        "trials": 288,
+        "correct": 197,
+        "accuracy": 0.6840277777777778,
+        "accepted_correct": 39,
+        "wrong_moves": 0,
+        "stopped": 249,
+        "confusion": [
+          [
+            58,
+            3,
+            10,
+            1
+          ],
+          [
+            5,
+            52,
+            6,
+            9
+          ],
+          [
+            16,
+            12,
+            38,
+            6
+          ],
+          [
+            8,
+            4,
+            11,
+            49
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 163,
+        "accuracy": 0.5659722222222222,
+        "accepted_correct": 68,
+        "wrong_moves": 6,
+        "stopped": 214,
+        "confusion": [
+          [
+            63,
+            9,
+            0,
+            0
+          ],
+          [
+            4,
+            66,
+            0,
+            2
+          ],
+          [
+            27,
+            42,
+            2,
+            1
+          ],
+          [
+            13,
+            25,
+            2,
+            32
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 103,
+        "accuracy": 0.3576388888888889,
+        "accepted_correct": 68,
+        "wrong_moves": 80,
+        "stopped": 140,
+        "confusion": [
+          [
+            71,
+            0,
+            1,
+            0
+          ],
+          [
+            51,
+            11,
+            8,
+            2
+          ],
+          [
+            55,
+            1,
+            11,
+            5
+          ],
+          [
+            51,
+            1,
+            10,
+            10
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 167,
+        "accuracy": 0.5798611111111112,
+        "accepted_correct": 3,
+        "wrong_moves": 0,
+        "stopped": 285,
+        "confusion": [
+          [
+            50,
+            0,
+            11,
+            11
+          ],
+          [
+            1,
+            43,
+            20,
+            8
+          ],
+          [
+            8,
+            8,
+            39,
+            17
+          ],
+          [
+            7,
+            2,
+            28,
+            35
+          ]
+        ]
+      }
+    },
+    "A09T": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T"
+      ],
+      "train_trials": 4195,
+      "group": {
+        "trials": 288,
+        "correct": 163,
+        "accuracy": 0.5659722222222222,
+        "accepted_correct": 63,
+        "wrong_moves": 30,
+        "stopped": 195,
+        "confusion": [
+          [
+            36,
+            33,
+            2,
+            1
+          ],
+          [
+            17,
+            36,
+            10,
+            9
+          ],
+          [
+            18,
+            6,
+            36,
+            12
+          ],
+          [
+            5,
+            4,
+            8,
+            55
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 106,
+        "accuracy": 0.3680555555555556,
+        "accepted_correct": 81,
+        "wrong_moves": 108,
+        "stopped": 99,
+        "confusion": [
+          [
+            23,
+            7,
+            4,
+            38
+          ],
+          [
+            2,
+            5,
+            4,
+            61
+          ],
+          [
+            2,
+            1,
+            6,
+            63
+          ],
+          [
+            0,
+            0,
+            0,
+            72
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 108,
+        "accuracy": 0.375,
+        "accepted_correct": 44,
+        "wrong_moves": 65,
+        "stopped": 179,
+        "confusion": [
+          [
+            16,
+            9,
+            30,
+            17
+          ],
+          [
+            1,
+            8,
+            39,
+            24
+          ],
+          [
+            2,
+            1,
+            40,
+            29
+          ],
+          [
+            0,
+            0,
+            28,
+            44
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 138,
+        "accuracy": 0.4791666666666667,
+        "accepted_correct": 7,
+        "wrong_moves": 3,
+        "stopped": 278,
+        "confusion": [
+          [
+            33,
+            27,
+            10,
+            2
+          ],
+          [
+            4,
+            25,
+            26,
+            17
+          ],
+          [
+            11,
+            5,
+            34,
+            22
+          ],
+          [
+            2,
+            2,
+            22,
+            46
+          ]
+        ]
+      }
+    },
+    "A09E": {
+      "sessions": [
+        "A01E",
+        "A01T",
+        "A02E",
+        "A02T",
+        "A03E",
+        "A03T",
+        "A04E",
+        "A04T",
+        "A05E",
+        "A05T",
+        "A06E",
+        "A06T",
+        "A07E",
+        "A07T",
+        "A08E",
+        "A08T"
+      ],
+      "train_trials": 4195,
+      "group": {
+        "trials": 288,
+        "correct": 174,
+        "accuracy": 0.6041666666666666,
+        "accepted_correct": 80,
+        "wrong_moves": 33,
+        "stopped": 175,
+        "confusion": [
+          [
+            28,
+            44,
+            0,
+            0
+          ],
+          [
+            14,
+            26,
+            17,
+            15
+          ],
+          [
+            5,
+            5,
+            56,
+            6
+          ],
+          [
+            3,
+            1,
+            4,
+            64
+          ]
+        ]
+      },
+      "fixed": {
+        "trials": 288,
+        "correct": 141,
+        "accuracy": 0.4895833333333333,
+        "accepted_correct": 90,
+        "wrong_moves": 74,
+        "stopped": 124,
+        "confusion": [
+          [
+            33,
+            25,
+            5,
+            9
+          ],
+          [
+            1,
+            9,
+            5,
+            57
+          ],
+          [
+            0,
+            1,
+            27,
+            44
+          ],
+          [
+            0,
+            0,
+            0,
+            72
+          ]
+        ]
+      },
+      "old": {
+        "trials": 288,
+        "correct": 106,
+        "accuracy": 0.3680555555555556,
+        "accepted_correct": 69,
+        "wrong_moves": 100,
+        "stopped": 119,
+        "confusion": [
+          [
+            13,
+            36,
+            18,
+            5
+          ],
+          [
+            2,
+            4,
+            59,
+            7
+          ],
+          [
+            1,
+            0,
+            64,
+            7
+          ],
+          [
+            0,
+            0,
+            47,
+            25
+          ]
+        ]
+      },
+      "aligned_single": {
+        "trials": 288,
+        "correct": 138,
+        "accuracy": 0.4791666666666667,
+        "accepted_correct": 1,
+        "wrong_moves": 5,
+        "stopped": 282,
+        "confusion": [
+          [
+            32,
+            39,
+            1,
+            0
+          ],
+          [
+            7,
+            12,
+            39,
+            14
+          ],
+          [
+            3,
+            10,
+            48,
+            11
+          ],
+          [
+            1,
+            0,
+            25,
+            46
+          ]
+        ]
+      }
+    }
+  }
+}

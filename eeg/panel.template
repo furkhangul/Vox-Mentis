@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandPilot Car • EEG laboratuvarı</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1017;color:#f3f7fa;font:15px system-ui,sans-serif;--mint:#64f0c0;--dim:#99acbf;--line:#283645}
+main{max-width:1020px;margin:auto;padding:28px 24px}
+header,.row,nav,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding-bottom:21px}header b{font-size:19px;letter-spacing:-.6px;display:flex;align-items:center;gap:10px}
+small,.muted,footer{color:var(--dim)}small{font-size:13px}.badge{color:var(--mint);font:12px ui-monospace,monospace;letter-spacing:1px}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1.4px;line-height:1.15;margin:30px 0 8px}p{line-height:1.5;margin:0}
+nav{margin:24px 0 18px;justify-content:flex-start;flex-wrap:wrap}
+button{font:inherit;font-size:14px;font-weight:550;border:1px solid #344456;background:#141e2a;color:#dfe9f5;cursor:pointer;border-radius:9px;padding:10px 16px}
+button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:#173831;color:var(--mint);border-color:#388974}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:#101923;border-radius:14px}
+.stats div{padding:17px 20px}.stats b{display:block;font-size:27px;letter-spacing:-1px;margin-top:3px}
+#wrong{color:#ff987e}#correct{color:var(--mint)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin:16px 0}
+section{background:#101923;border:1px solid var(--line);border-radius:15px;padding:20px;min-width:0}
+.track{position:relative;background:radial-gradient(ellipse at center,#1c3442,transparent 75%),linear-gradient(#26334255 1px,transparent 1px),linear-gradient(90deg,#26334255 1px,transparent 1px);background-size:auto,32px 32px,32px 32px;background-position:center;display:flex;align-items:center;justify-content:center;min-height:225px;border-radius:10px;overflow:hidden;margin:12px 0}
+.track:before{content:'';position:absolute;width:180px;height:180px;border:1px dashed #476276;border-radius:50%}
+.track span{position:absolute;font-size:12px;font-weight:bold;color:#8099af;letter-spacing:2px}.track span.on{color:var(--mint)}
+#car{transition:transform .35s ease;width:57px;height:106px;filter:drop-shadow(0 10px 8px #0007)}
+#command{letter-spacing:1px;color:var(--mint)}
+input{width:100%;accent-color:var(--mint);margin:14px 0;cursor:pointer}
+.controls{margin-top:5px}#play{flex:1;background:var(--mint);color:#071f1b}
+h2{font-size:18px;margin:0 0 18px;letter-spacing:-.5px}
+.bar{height:7px;background:#263242;border-radius:4px;margin:7px 0 15px;overflow:hidden}
+.bar div{height:100%;background:#637f9a;border-radius:4px}.bar div.win{background:var(--mint)}
+hr{border:none;border-top:1px solid var(--line);margin:19px 0}
+footer{font-size:13px;line-height:1.6}a{color:inherit}strong,b{font-variant-numeric:tabular-nums}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stats div{padding:12px}main{padding:16px}nav button{flex:1;padding:9px}.badge{font-size:10px}header b{font-size:16px}}
+.summary{display:flex;gap:clamp(12px,6vw,72px);margin:24px 0 16px}
+.summary b{display:block;font-size:clamp(19px,3vw,28px);line-height:1.4}
+#diff,#newRate,.newScore{color:var(--mint)}
+#people{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin-bottom:8px}
+#people button{padding:10px 4px;font-size:13px;font-variant-numeric:tabular-nums}
+#people b,#people small{display:block;margin-top:4px}
+#people b{font-size:16px}
+#people button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--mint)}
+#one{margin-left:auto}
+@media(max-width:720px){#people{grid-template-columns:repeat(4,1fr)}.summary{gap:12px}.summary div{flex:1}.summary small{display:block;min-height:40px}nav{gap:6px}nav button{font-size:13px}}
+</style>
+<main>
+<header><b><svg width="36" height="28" viewBox="0 0 36 28" fill="none" stroke="#64f0c0" stroke-width="3" stroke-linejoin="round"><path d="M0 15h7l4-10 6 19L23 2l5 13h8"/></svg>HandPilot Car</b><span class="badge">EEG / KAYIT OYNATMA</span></header>
+<h1>EEG’den yön tahmini</h1>
+<p class="muted" id="intro">Bir kişide eğitilen ilk modelin iki farklı katılımcıdaki performansını incele.</p>
+<div id="comparison" hidden>
+<div class="summary"><div><small>Tek kişiyle eğitim</small><b id="oldRate"></b></div><div><small>8 kişiyle eğitim</small><b id="newRate"></b></div><div><small>Doğruluk farkı</small><b id="diff"></b></div></div>
+<div id="people" aria-label="Katılımcı seçimi"></div>
+<small>Her sütunda üstte yeni, altta eski modelin ham doğruluğu var. Denemeleri incelemek için bir katılımcı seç.</small>
+</div>
+<nav><button id="group" aria-pressed="true" hidden>8 kişi · Yeni model</button><button id="original" aria-pressed="false" hidden>1 kişi · İlk model</button><button id="one" aria-pressed="true">A01 · Aynı kişi, farklı gün</button><button id="two" aria-pressed="false">A02 · Farklı kişi</button></nav>
+<p id="detail" style="margin:0 0 12px"></p>
+<div class="stats">
+<div><small>Ham doğruluk</small><b id="acc"></b></div>
+<div><small>Doğru yön</small><b id="correct"></b></div>
+<div><small>Yanlış yön</small><b id="wrong"></b></div>
+<div><small>DUR kararı</small><b id="stops"></b></div>
+</div>
+<div class="grid">
+<section>
+<div class="row"><small id="number"></small><strong id="command"></strong></div>
+<div class="track">
+<span style="left:8%">SOL</span><span style="right:8%">SAĞ</span><span style="top:5%">İLERİ</span><span style="bottom:5%">GERİ</span>
+<svg id="car" viewBox="0 0 60 112" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 19Q6 2 30 2Q54 2 54 19L56 96Q55 109 30 109Q5 109 4 96Z" fill="#c2d7e2" stroke="#e8f4fa" stroke-width="2"/>
+<path d="M25 3H35V108H25Z" fill="#54cca8"/><path d="M10 30Q30 21 50 30L44 49Q30 45 16 49ZM10 38L14 52V74L9 82ZM50 38L46 52V74L51 82ZM16 78Q30 82 44 78L50 92Q30 99 10 92Z" fill="#10202f"/>
+<path d="M11 15L20 10M49 15L40 10" stroke="#fff" stroke-width="5"/><path d="M10 101L20 104M50 101L40 104" stroke="#ff624e" stroke-width="4"/>
+</svg></div>
+<div class="row" style="margin:0 0 10px"><small>ESP32 önizleme</small><code id="params"></code></div>
+<div class="row"><small>Hedef <strong id="target"></strong></small><strong id="result"></strong></div>
+<input type="range" id="trial" min="1" max="288" value="1" aria-label="Deneme numarası">
+<div class="controls"><button id="prev" aria-label="Önceki deneme">←</button><button id="play">Oynat</button><button id="next" aria-label="Sonraki deneme">→</button></div>
+</section>
+<section>
+<h2>Model skorları</h2><div id="bars"></div>
+<hr>
+<div class="row"><b>Komut eşiği</b><strong id="pct"></strong></div>
+<input id="threshold" type="range" min="25" max="100" value="__LIMIT__" aria-label="Komut eşiği">
+<p class="muted" style="font-size:14px">En yüksek skor eşiğin altındaysa DUR seçilir. Skor, komutun doğru olacağını garanti etmez.</p>
+</section>
+</div>
+<footer>Her oturumda 288 deneme var. Ham doğruluk, eşik uygulanmadan önceki sonucu gösterir. DUR sayısı dinlenme tespiti değildir. Sol ve sağ, ileri yönde kavis anlamına gelir. Bu simülasyon araca komut göndermez. <a href="https://bnci-horizon-2020.eu/database/data-sets">BNCI 001-2014</a> · 22 EEG kanalı · 250 Hz · 3 saniyelik pencereler</footer>
+</main>
+<script>
+const commands=__COMMANDS__, data=__DATA__, get=id=>document.getElementById(id), labels=['SOL','SAĞ','İLERİ','GERİ'], tasks=['Sol el','Sağ el','İki ayak','Dil'];
+const paired=__PAIRED__;
+let session=0,timer=null,person=0,method='group';
+const best=p=>p.indexOf(Math.max(...p)), pct=x=>'%'+(x*100).toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1});
+function render(){
+ const sample=paired[person];
+ const {y,scores}=session===2?{y:sample.y,scores:sample[method]}:data[session], t=+get('threshold').value/100, i=+get('trial').value-1;
+ let correct=0,wrong=0,raw=0;
+ scores.forEach((s,k)=>{let hit=best(s)===y[k];if(hit)raw++;if(Math.max(...s)>=t){if(hit)correct++;else wrong++}});
+ const s=scores[i],m=best(s),d=s[m]>=t?m:4;
+ for(const [key,value] of Object.entries({params:commands[d],acc:pct(raw/y.length),correct,wrong,stops:y.length-correct-wrong,pct:'%'+get('threshold').value,number:'Deneme '+(i+1)+' / '+y.length,command:labels[d]||'DUR',target:tasks[y[i]]+' → '+labels[y[i]],result:d===4?'Eşik altında':d===y[i]?'Doğru yön':'Yanlış yön'})) get(key).textContent=value;
+ get('result').style.color=d===4?'#aabbd0':d===y[i]?'#64f0c0':'#ff987e';
+ get('car').style.transform=['translateX(-53px) rotate(-40deg)','translateX(53px) rotate(40deg)','translateY(-32px)','translateY(32px)','none'][d];
+ document.querySelectorAll('.track span').forEach((el,j)=>el.classList.toggle('on',j===d));
+ get('bars').innerHTML=s.map((v,j)=>'<div class="row"><span>'+tasks[j]+' <small>→ '+labels[j]+'</small></span><b>'+pct(v)+'</b></div><div class="bar"><div class="'+(j===m?'win':'')+'" style="width:'+100*v+'%"></div></div>').join('');
+}
+function pause(){clearInterval(timer);timer=null;get('play').textContent='Oynat'}
+function step(n){get('trial').value=(+get('trial').value-1+n+288)%288+1;render()}
+get('play').onclick=()=>{if(timer)return pause();get('play').textContent='Duraklat';step(1);timer=setInterval(()=>step(1),2000)};
+function selectSubject(index,key){
+ pause(); person=index; method=key;
+ session=key==='personal'?0:2;
+ get('one').setAttribute('aria-pressed',session===0);
+ get('original').setAttribute('aria-pressed',key==='old');
+ get('group').setAttribute('aria-pressed',key==='group');
+ document.querySelectorAll('#people button').forEach((el,k)=>el.setAttribute('aria-pressed',session===2&&k===person));
+ get('detail').textContent=session===0?'A01 · İlk modelin kendi katılımcısı. Ortalamaya dahil değil.':paired[index].name+' · İkinci gün / '+(key==='group'?'Bu kişi eğitimden çıkarıldı.':'Yalnızca A01’in ilk gününde eğitildi.');
+ render();
+}
+if(paired.length){
+ const rate=(sample,key)=>sample.y.reduce((n,v,k)=>n+(best(sample[key][k])===v),0)/sample.y.length;
+ const average=key=>paired.reduce((n,v)=>n+rate(v,key),0)/paired.length;
+ get('intro').textContent='İki model, aynı 2.304 deneme. Her testte katılımcının iki oturumu da yeni modelin eğitimi dışında tutuldu.';
+ get('oldRate').textContent=pct(average('old'));
+ get('newRate').textContent=pct(average('group'));
+ get('diff').textContent='+'+((average('group')-average('old'))*100).toFixed(1).replace('.',',')+' puan';
+ get('comparison').hidden=get('group').hidden=get('original').hidden=false;
+ get('two').hidden=true;
+ get('one').textContent='A01 · Kişisel sonuç';
+ paired.forEach((r,k)=>{
+  const b=document.createElement('button');
+  b.innerHTML=r.name+'<b class="newScore">'+pct(rate(r,'group'))+'</b><small>'+pct(rate(r,'old'))+'</small>';
+  b.onclick=()=>selectSubject(k,method==='personal'?'group':method);
+  get('people').appendChild(b);
+ });
+ get('one').onclick=()=>selectSubject(person,'personal');
+ get('original').onclick=()=>selectSubject(person,'old');
+ get('group').onclick=()=>selectSubject(person,'group');
+ selectSubject(0,'group');
+}else{
+ ['one','two'].forEach((id,i)=>get(id).onclick=()=>{pause();session=i;get('one').setAttribute('aria-pressed',i===0);get('two').setAttribute('aria-pressed',i===1);render()});
+}
+get('next').onclick=()=>{pause();step(1)};get('prev').onclick=()=>{pause();step(-1)};
+get('trial').oninput=()=>{pause();render()};get('threshold').oninput=render;render();
+</script>
+</html>

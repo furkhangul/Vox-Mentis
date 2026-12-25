@@ -1,0 +1,53 @@
+<!doctype html><html lang="tr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vox Mentis • 24 katılımcıda EEG testi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1017;color:#f2f7fb;font:15px/1.5 system-ui;--m:#64efbd;--dim:#a9bdce;--l:#273746}
+main{max-width:1000px;margin:auto;padding:25px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}header{border-bottom:1px solid var(--l);padding-bottom:18px;font-size:17px}
+header span,small,.sub,footer{color:var(--dim);font-size:13px}header b{color:var(--m)}h1{letter-spacing:-1.2px;line-height:1.12;margin:25px 0 12px;font-size:clamp(24px,4vw,35px)}
+p{margin:6px 0 18px;color:var(--dim)}.filters{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0}
+label{color:var(--dim);font-size:13px;flex:auto}
+select{display:block;width:100%;font:inherit;font-size:15px;margin-top:6px;background:#162331;color:white;padding:11px;border-radius:7px;border:1px solid #3c5367}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stats div,section{background:#101a25;border:1px solid var(--l);padding:16px;border-radius:12px}
+.stats b{display:block;font-size:29px;letter-spacing:-1px}
+#rate{color:var(--m)}
+#note{font-size:14px;margin:15px 0;color:#bccbd9}
+section{margin:18px 0}h2{font-size:17px;margin:0}
+#bars{display:grid;grid-template-columns:1fr 1fr;gap:8px 30px;margin-top:16px}
+.bar{display:grid;grid-template-columns:36px 1fr 56px;align-items:center;gap:9px;font-size:13px;font-variant-numeric:tabular-nums}
+.bar b{text-align:right}.rail{background:#213345;height:10px;position:relative;border-radius:2px}
+.rail:after{content:'';position:absolute;left:70%;top:-2px;height:14px;width:1px;background:#fff9}
+.fill{height:100%;background:#72b7ed;border-radius:2px}.hit{background:var(--m)}
+footer{margin-bottom:25px}a{color:var(--m)}
+@media(max-width:670px){main{padding:14px}.stats,#bars{grid-template-columns:1fr}.stats div{padding:10px 14px}.stats b{font-size:22px}.row{display:block}header span{font-size:11px}}
+</style>
+<main><header><b>VOX MENTIS</b><span>HANDPILOT CAR / EEG TESTİ</span></header>
+<h1>Dört yön için doğruluk</h1>
+<p>24 kişi dört görevi de yaptı. 109 kişinin ek verisi sol ve sağ el ayrımında kullanıldı. Her testte bir kişinin iki günü de grup eğitiminin dışında tutuldu.</p>
+<div class="filters">
+<label>Test koşulu<select id="mode"><option value="group">Kalibrasyonsuz · İki gün</option><option value="day2">Kalibrasyonsuz · İkinci gün</option><option value="calibrated">İlk günle kalibre · İkinci gün</option></select></label>
+<label>Kayıtlar<select id="dataset"><option value="">İki merkez · 24 kişi</option><option value="A">Graz · 9 kişi</option><option value="Z">Zhejiang · 15 kişi</option></select></label>
+<label>Karar başına pencere<select id="repeat"><option value="1">1 · Tek deneme</option><option value="2">2 · Simülasyon</option><option value="3">3 · Simülasyon</option><option value="4">4 · Simülasyon</option><option value="5">5 · Simülasyon</option></select></label>
+</div>
+<div class="stats"><div><small>Tüm kararlarda doğruluk</small><b id="rate"></b><span id="count" class="sub"></span></div>
+<div><small>%75 eşiğini geçen kararlar</small><b id="coverage"></b><span class="sub" id="stopped"></span></div>
+<div><small>Eşiği geçenlerde doğruluk</small><b id="conditional"></b><span class="sub" id="wrong"></span></div></div>
+<p id="note"></p>
+<section><div class="row"><h2>Katılımcı başına doğruluk</h2><small>İnce çizgi %70 hedefini gösterir.</small></div><div id="bars"></div></section>
+<footer>A kodları Graz, Z kodları Zhejiang kayıtlarıdır. Sonuçlar deneme sayısına göre ağırlıklıdır. Skor eşiğinin altındaki kararlar DUR sayılır. Dinlenme testi yapılmadı. Panel yalnızca kayıtlı tahminleri gösterir. <a href="HandPilot.html">Önceki modelin paneli</a></footer>
+</main>
+<script>
+const data=__RESULTS__, $=x=>document.getElementById(x), pct=v=>'%'+(100*v).toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1}),num=n=>n.toLocaleString('tr-TR');
+function render(){
+const k=+$('repeat').value,mode=$('mode').value;
+const rows=Object.entries(data[mode+k]).filter(([pid])=>pid.startsWith($('dataset').value));
+const [n,h,a,t]=rows.reduce((tot,[id,v])=>v.map((x,i)=>x+tot[i]),[0,0,0,0]);
+$('rate').textContent=pct(h/n);$('count').textContent=num(h)+' / '+num(n)+' doğru';
+$('coverage').textContent=pct(a/n);$('stopped').textContent=num(n-a)+' DUR kararı';
+$('conditional').textContent=a?pct(t/a):'—';$('wrong').textContent=num(a-t)+' yanlış / '+num(a)+' kabul';
+$('note').textContent=(mode==='calibrated'?'Kişinin ilk günündeki etiketli örnekler kullanıldı. ':'Test kişisinin yön etiketleri eğitimde kullanılmadı. ')+(k===1?'Her yön tahmini üç saniyelik tek bir EEG penceresine dayanır.':'Çevrimdışı simülasyon. Aynı kişi ve günde aynı etikete sahip '+k+' ayrı deneme sonradan birleştirildi. Eksik gruplar dışarıda bırakıldı. Bu sonuç canlı ve ardışık bir komut testi değildir.');
+$('bars').innerHTML=rows.map(([id,[n,h]])=>'<div class="bar">'+id+'<div class="rail"><div class="fill '+(h/n>=.7?'hit':'')+'" style="width:'+100*h/n+'%"></div></div><b>'+pct(h/n)+'</b></div>').join('');
+}
+document.querySelectorAll('select').forEach(el=>el.onchange=render);render();
+</script></html>

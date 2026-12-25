@@ -1,0 +1,41 @@
+{
+  "labels": [
+    "SOL",
+    "SAĞ",
+    "İLERİ",
+    "GERİ"
+  ],
+  "trials": 288,
+  "accuracy": 0.2604166666666667,
+  "balanced_accuracy": 0.2604166666666667,
+  "confusion_true_by_predicted": [
+    [
+      61,
+      8,
+      3,
+      0
+    ],
+    [
+      56,
+      11,
+      5,
+      0
+    ],
+    [
+      66,
+      3,
+      3,
+      0
+    ],
+    [
+      63,
+      7,
+      2,
+      0
+    ]
+  ],
+  "threshold": 0.75,
+  "accepted": 216,
+  "accepted_correct": 56,
+  "stopped": 72
+}
